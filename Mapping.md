@@ -1,5 +1,5 @@
 # Principles
-
+[This set of notes](http://paldhous.github.io/ucb/2016/dataviz/week9.html) by Peter Aldhous is a great place to start!
 
 # Tools
 ## Geocoding
